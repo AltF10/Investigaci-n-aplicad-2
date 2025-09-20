@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejemplo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header class="bg-dark">
+      <ul class="nav justify-content-center">
+  <li class="nav-item">
+    <a class="nav-link text-white" aria-current="page" href="../index.html">Inicio</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link active text-white" href="../page/ejemplo1.html">Ejemplo 1</a>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+  </li>
+</ul>
+    </header>
+    <div class="container-fuid" >
+        <div class="col-12 bg-primary py-3 text-center">
+            <p class="h1 text-white">Expresiones regulares - Ejemplo 1</p>
+        </div>
+        <div class="col-12 py-3 text-center mt-3">
+            <p class="h3">
+                El siguiente ejemplo se basa en hacer coincidencias con un 
+                texto haciendo el recuento de cuantas veces puede aparecer
+                una letra o una palabra. 
+            </p>
+        </div>
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2>Recuento entre texto</h2>
+            </div>
+            <div class="col-9 py-1 ps-5">
+                <input type="text" class="form-control" id="busqueda" placeholder="Pon una letra (a-z) o una palabra">
+            </div>
+            <div class="col-3 py-1 justify-content-center">
+                <button type="button" class="btn btn-primary" id="mostrarbtn">Encontrar</button>
+            </div>
+        </div>
+        <div class="row">
+            <div class="container-fuid">
+                <h3 class="bg-danger ps-5">Texto de prueba</h3>
+                <div class="col-12 py-1 text-center ps-5 pe-5">
+                    <input type="text" class="form-control" id="textohilo" placeholder="Inserte una frase o texto">
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="../js/ejemplo1.js" defer></script>
+</body>
+</html>
